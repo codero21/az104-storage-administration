@@ -54,6 +54,12 @@ The storage account contains a private blob container and test PNG. Microsoft En
 - The diagram uses an Azure identity icon to illustrate authentication, not a deployed Entra resource inside the resource group.
 - For a reusable lab, verify current Azure pricing and remove resources when no longer needed.
 
+## Resource cleanup
+
+**Completed December 2026:** After successful validation and publication of the project evidence, I deleted the dedicated Azure lab resource group (`rg-az104-storage-lab`) and its contained storage resources to prevent ongoing sandbox charges.
+
+The architecture diagram and test results remain in this repository as documentation of the completed deployment. The live Azure endpoints are no longer available.
+
 ## Further reading
 - [Create an Azure storage account](https://learn.microsoft.com/en-us/azure/storage/common/storage-account-create)
 - [Manage storage account keys](https://learn.microsoft.com/en-us/azure/storage/common/storage-account-keys-manage)
